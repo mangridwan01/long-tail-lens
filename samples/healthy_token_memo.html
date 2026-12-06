@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Due-Diligence Memo — NSTR</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; color: #1a1a1a; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+td, th { border: 1px solid #ccc; padding: 6px 8px; text-align: left; font-size: 0.92rem; }
+code { background: #f2f2f2; padding: 1px 4px; overflow-wrap: anywhere; }
+.verdict { background: #f6f8fa; border-left: 4px solid #57606a; padding: 10px 14px; }
+footer { color: #555; font-size: 0.85rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>Token Due-Diligence Memo — Northstar Rewards (NSTR)</h1>
+<p><strong>Token (Solana mint):</strong> <code>Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP</code><br>
+<strong>Generated:</strong> 2026-12-05T02:30:00Z &middot; <strong>Data mode:</strong> fixture</p>
+<p style="background:#fff3cd;border:1px solid #e0a800;padding:8px"><strong>OFFLINE DEMO — FIXTURE DATA.</strong> Generated from a bundled sample dataset, not the live API.</p>
+<div class="verdict"><strong>Verdict:</strong> Risk score <strong>5/100 (Low)</strong>.<br>
+Price $2.410000 &middot; Market cap $48,200,000 &middot;
+Liquidity $3,200,000 &middot; Top-10 holders 31.0% &middot;
+Sell share 47.3%</div>
+<h2>Risk breakdown</h2>
+<table>
+<tr><th>Rule</th><th>Points</th><th>Evidence</th><th>Source</th></tr>
+<tr><td>Holder concentration</td><td>5/25</td><td>Top 10 wallets hold 31.0% of supply; largest single wallet 4.2%.</td><td><sup>[3]</sup></td></tr>
+<tr><td>Liquidity depth</td><td>0/20</td><td>Total reserve across pools is $3,200,000.</td><td><sup>[1]</sup></td></tr>
+<tr><td>Pool age</td><td>0/10</td><td>Main pool is 240.5 days old.</td><td><sup>[4]</sup></td></tr>
+<tr><td>Authorities</td><td>0/20</td><td>Mint authority renounced (+0); Freeze authority renounced (+0).</td><td><sup>[2]</sup></td></tr>
+<tr><td>Sell pressure</td><td>0/15</td><td>Sells are 47.3% of recent trade volume across 24 trades.</td><td><sup>[5]</sup></td></tr>
+<tr><td>Market size</td><td>0/10</td><td>Market capitalisation is $48,200,000.</td><td><sup>[1]</sup></td></tr>
+<tr><td><strong>Total</strong></td><td><strong>5/100</strong></td>
+<td>Band: <strong>Low</strong></td><td></td></tr>
+</table>
+<h2>Sources</h2>
+<p>[1] GET /onchain/networks/solana/tokens/Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP — fetched 2026-12-05T02:30:00Z (fixture data)<br>
+[2] GET /onchain/networks/solana/tokens/Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP/info — fetched 2026-12-05T02:30:00Z (fixture data)<br>
+[3] GET /onchain/networks/solana/tokens/Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP/top_holders — fetched 2026-12-05T02:30:00Z (fixture data)<br>
+[4] GET /onchain/networks/solana/tokens/Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP/pools — fetched 2026-12-05T02:30:00Z (fixture data)<br>
+[5] GET /onchain/networks/solana/tokens/Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP/trades — fetched 2026-12-05T02:30:00Z (fixture data)<br>
+[6] GET /onchain/networks/solana/pools/NstrPooL1111111111111111111111111111111111/ohlcv/day — fetched 2026-12-05T02:30:00Z (fixture data)</p>
+<footer>Data provided by CoinGecko API (https://www.coingecko.com/en/api).<br>
+Research tool only — not financial advice. See the Markdown memo for the full
+key-figures table, pool list, holder list and data gaps.</footer>
+</body>
+</html>
