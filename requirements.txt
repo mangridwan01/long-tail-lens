@@ -1,0 +1,2 @@
+# No third-party dependencies. The agent runs on the Python 3.11+ standard
+# library only (urllib, json, dataclasses, argparse).
