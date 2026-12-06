@@ -1,0 +1,639 @@
+{
+  "_fixture": true,
+  "_label": "Invented 'healthy' token \u2014 demonstration data only, not a real asset.",
+  "address": "Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP",
+  "fetched_at": "2026-12-05T02:30:00Z",
+  "responses": {
+    "token": {
+      "data": {
+        "id": "solana_Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP",
+        "type": "token",
+        "attributes": {
+          "address": "Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP",
+          "name": "Northstar Rewards",
+          "symbol": "NSTR",
+          "decimals": 9,
+          "price_usd": "2.41",
+          "market_cap_usd": "48200000",
+          "fdv_usd": "60500000",
+          "total_supply": "25100000",
+          "total_reserve_in_usd": "3200000",
+          "volume_usd": {
+            "h24": "412000"
+          }
+        }
+      }
+    },
+    "info": {
+      "data": {
+        "id": "solana_Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP",
+        "type": "token_info",
+        "attributes": {
+          "address": "Nstr7vTZ6wq3kYVn8sXm4pQdJf2aBcDeFgHiJkLmNoP",
+          "name": "Northstar Rewards",
+          "symbol": "NSTR",
+          "gt_score": 82.4,
+          "holders_count": 18432,
+          "mint_authority": null,
+          "freeze_authority": null,
+          "description": "Fixture token info (invented)."
+        }
+      }
+    },
+    "top_holders": {
+      "data": [
+        {
+          "id": "solana_Nstr0",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr00HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "4200000",
+            "percentage": 4.2
+          }
+        },
+        {
+          "id": "solana_Nstr1",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr01HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "3900000",
+            "percentage": 3.9
+          }
+        },
+        {
+          "id": "solana_Nstr2",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr02HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "3600000",
+            "percentage": 3.6
+          }
+        },
+        {
+          "id": "solana_Nstr3",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr03HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "3300000",
+            "percentage": 3.3
+          }
+        },
+        {
+          "id": "solana_Nstr4",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr04HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "3100000",
+            "percentage": 3.1
+          }
+        },
+        {
+          "id": "solana_Nstr5",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr05HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2900000",
+            "percentage": 2.9
+          }
+        },
+        {
+          "id": "solana_Nstr6",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr06HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2700000",
+            "percentage": 2.7
+          }
+        },
+        {
+          "id": "solana_Nstr7",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr07HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2500000",
+            "percentage": 2.5
+          }
+        },
+        {
+          "id": "solana_Nstr8",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr08HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2400000",
+            "percentage": 2.4
+          }
+        },
+        {
+          "id": "solana_Nstr9",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr09HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2400000",
+            "percentage": 2.4
+          }
+        },
+        {
+          "id": "solana_Nstr10",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr10HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2200000",
+            "percentage": 2.2
+          }
+        },
+        {
+          "id": "solana_Nstr11",
+          "type": "holder",
+          "attributes": {
+            "address": "Nstr11HoLderWaLLetAddressxxxxxxxxxxxx",
+            "amount": "2000000",
+            "percentage": 2.0
+          }
+        }
+      ]
+    },
+    "pools": {
+      "data": [
+        {
+          "id": "p1",
+          "type": "pool",
+          "attributes": {
+            "address": "NstrPooL1111111111111111111111111111111111",
+            "name": "NSTR / SOL",
+            "reserve_in_usd": "2350000",
+            "volume_usd": {
+              "h24": "298000"
+            },
+            "pool_created_at": "2026-04-08T15:00:00Z",
+            "transactions": {
+              "h24": {
+                "buys": 412,
+                "sells": 388
+              }
+            }
+          }
+        },
+        {
+          "id": "p2",
+          "type": "pool",
+          "attributes": {
+            "address": "NstrPooL2222222222222222222222222222222222",
+            "name": "NSTR / USDC",
+            "reserve_in_usd": "610000",
+            "volume_usd": {
+              "h24": "84000"
+            },
+            "pool_created_at": "2026-05-19T09:30:00Z",
+            "transactions": {
+              "h24": {
+                "buys": 121,
+                "sells": 104
+              }
+            }
+          }
+        },
+        {
+          "id": "p3",
+          "type": "pool",
+          "attributes": {
+            "address": "NstrPooL3333333333333333333333333333333333",
+            "name": "NSTR / SOL",
+            "reserve_in_usd": "240000",
+            "volume_usd": {
+              "h24": "30000"
+            },
+            "pool_created_at": "2026-08-02T12:00:00Z",
+            "transactions": {
+              "h24": {
+                "buys": 55,
+                "sells": 61
+              }
+            }
+          }
+        }
+      ]
+    },
+    "trades": {
+      "data": [
+        {
+          "id": "trade_0",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "14200",
+            "timestamp": "2026-12-05T01:00:00Z"
+          }
+        },
+        {
+          "id": "trade_1",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "12800",
+            "timestamp": "2026-12-05T02:07:00Z"
+          }
+        },
+        {
+          "id": "trade_2",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "18500",
+            "timestamp": "2026-12-05T01:14:00Z"
+          }
+        },
+        {
+          "id": "trade_3",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "15900",
+            "timestamp": "2026-12-05T02:21:00Z"
+          }
+        },
+        {
+          "id": "trade_4",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "22100",
+            "timestamp": "2026-12-05T01:28:00Z"
+          }
+        },
+        {
+          "id": "trade_5",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "19400",
+            "timestamp": "2026-12-05T02:35:00Z"
+          }
+        },
+        {
+          "id": "trade_6",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "11700",
+            "timestamp": "2026-12-05T01:42:00Z"
+          }
+        },
+        {
+          "id": "trade_7",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "13200",
+            "timestamp": "2026-12-05T02:49:00Z"
+          }
+        },
+        {
+          "id": "trade_8",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "16900",
+            "timestamp": "2026-12-05T01:56:00Z"
+          }
+        },
+        {
+          "id": "trade_9",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "14800",
+            "timestamp": "2026-12-05T02:03:00Z"
+          }
+        },
+        {
+          "id": "trade_10",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "20300",
+            "timestamp": "2026-12-05T01:10:00Z"
+          }
+        },
+        {
+          "id": "trade_11",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "17600",
+            "timestamp": "2026-12-05T02:17:00Z"
+          }
+        },
+        {
+          "id": "trade_12",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "13400",
+            "timestamp": "2026-12-05T01:24:00Z"
+          }
+        },
+        {
+          "id": "trade_13",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "12100",
+            "timestamp": "2026-12-05T02:31:00Z"
+          }
+        },
+        {
+          "id": "trade_14",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "15800",
+            "timestamp": "2026-12-05T01:38:00Z"
+          }
+        },
+        {
+          "id": "trade_15",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "13900",
+            "timestamp": "2026-12-05T02:45:00Z"
+          }
+        },
+        {
+          "id": "trade_16",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "19600",
+            "timestamp": "2026-12-05T01:52:00Z"
+          }
+        },
+        {
+          "id": "trade_17",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "16400",
+            "timestamp": "2026-12-05T02:59:00Z"
+          }
+        },
+        {
+          "id": "trade_18",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "12300",
+            "timestamp": "2026-12-05T01:06:00Z"
+          }
+        },
+        {
+          "id": "trade_19",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "11700",
+            "timestamp": "2026-12-05T02:13:00Z"
+          }
+        },
+        {
+          "id": "trade_20",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "17100",
+            "timestamp": "2026-12-05T01:20:00Z"
+          }
+        },
+        {
+          "id": "trade_21",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "15200",
+            "timestamp": "2026-12-05T02:27:00Z"
+          }
+        },
+        {
+          "id": "trade_22",
+          "type": "trade",
+          "attributes": {
+            "kind": "buy",
+            "volume_in_usd": "14900",
+            "timestamp": "2026-12-05T01:34:00Z"
+          }
+        },
+        {
+          "id": "trade_23",
+          "type": "trade",
+          "attributes": {
+            "kind": "sell",
+            "volume_in_usd": "13500",
+            "timestamp": "2026-12-05T02:41:00Z"
+          }
+        }
+      ]
+    },
+    "ohlcv": {
+      "data": {
+        "id": "ohlcv",
+        "type": "ohlcv",
+        "attributes": {
+          "ohlcv_list": [
+            [
+              1764810000,
+              2.3482,
+              2.3836,
+              2.324718,
+              2.36,
+              17200
+            ],
+            [
+              1764813600,
+              2.36,
+              2.3937,
+              2.3364,
+              2.37,
+              17200
+            ],
+            [
+              1764817200,
+              2.37,
+              2.3937,
+              2.3364,
+              2.36,
+              17200
+            ],
+            [
+              1764820800,
+              2.36,
+              2.4038,
+              2.3364,
+              2.38,
+              17200
+            ],
+            [
+              1764824400,
+              2.38,
+              2.4038,
+              2.3463000000000003,
+              2.37,
+              17200
+            ],
+            [
+              1764828000,
+              2.37,
+              2.4139,
+              2.3463000000000003,
+              2.39,
+              17200
+            ],
+            [
+              1764831600,
+              2.39,
+              2.4139,
+              2.3562,
+              2.38,
+              17200
+            ],
+            [
+              1764835200,
+              2.38,
+              2.4139,
+              2.3562,
+              2.39,
+              17200
+            ],
+            [
+              1764838800,
+              2.39,
+              2.424,
+              2.3661000000000003,
+              2.4,
+              17200
+            ],
+            [
+              1764842400,
+              2.4,
+              2.424,
+              2.3661000000000003,
+              2.39,
+              17200
+            ],
+            [
+              1764846000,
+              2.39,
+              2.424,
+              2.3661000000000003,
+              2.4,
+              17200
+            ],
+            [
+              1764849600,
+              2.4,
+              2.4341000000000004,
+              2.376,
+              2.41,
+              17200
+            ],
+            [
+              1764853200,
+              2.41,
+              2.4341000000000004,
+              2.376,
+              2.4,
+              17200
+            ],
+            [
+              1764856800,
+              2.4,
+              2.4341000000000004,
+              2.376,
+              2.41,
+              17200
+            ],
+            [
+              1764860400,
+              2.41,
+              2.4442,
+              2.3859,
+              2.42,
+              17200
+            ],
+            [
+              1764864000,
+              2.42,
+              2.4442,
+              2.3859,
+              2.41,
+              17200
+            ],
+            [
+              1764867600,
+              2.41,
+              2.4341000000000004,
+              2.376,
+              2.4,
+              17200
+            ],
+            [
+              1764871200,
+              2.4,
+              2.4341000000000004,
+              2.376,
+              2.41,
+              17200
+            ],
+            [
+              1764874800,
+              2.41,
+              2.4442,
+              2.3859,
+              2.42,
+              17200
+            ],
+            [
+              1764878400,
+              2.42,
+              2.4442,
+              2.3859,
+              2.41,
+              17200
+            ],
+            [
+              1764882000,
+              2.41,
+              2.4341000000000004,
+              2.3859,
+              2.41,
+              17200
+            ],
+            [
+              1764885600,
+              2.41,
+              2.4442,
+              2.3859,
+              2.42,
+              17200
+            ],
+            [
+              1764889200,
+              2.42,
+              2.4442,
+              2.3859,
+              2.41,
+              17200
+            ],
+            [
+              1764892800,
+              2.41,
+              2.4341000000000004,
+              2.3859,
+              2.41,
+              17200
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
